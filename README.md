@@ -29,7 +29,7 @@ Escape from Duckov의 핵심 게임플레이를 참고해 익스트랙션 슈터
 - 아이템 데이터와 런타임 인스턴스를 분리한 인벤토리 및 장비 시스템 구현
 - 씬 전환 시 스냅샷으로 인벤토리와 장비 상태를 유지하고 복원하는 시스템 구현
 
-[View Repository](https://github.com/gyunabry/SteelHunter-Unity3D)
+[💻Repository](https://github.com/gyunabry/SteelHunter-Unity3D) / [:page_facing_up:Technical Document](https://drive.google.com/file/d/1WcCkcAbp6nyyH95OJ5avG_Sb5Ia8gMwU/view?usp=drive_link)
 
 ---
 
@@ -47,7 +47,7 @@ Escape from Duckov의 핵심 게임플레이를 참고해 익스트랙션 슈터
 - JSON 기반 게임 데이터 저장 및 불러오기 시스템 구현
 - 팀장으로서 개발 일정 관리 및 시스템 통합 진행
 
-[View Repository](https://github.com/gyunabry/GM07-MagicAtelier-Unity3D)
+[💻Repository](https://github.com/gyunabry/GM07-MagicAtelier-Unity3D) / [:page_facing_up:Technical Document](https://drive.google.com/file/d/1f9WOM3E3tw1DFVKM6gxtWZV19fojKpW9/view?usp=drive_link)
 
 ---
 
@@ -65,7 +65,7 @@ Escape from Duckov의 핵심 게임플레이를 참고해 익스트랙션 슈터
 - 오브젝트 풀링을 통한 반복적인 생성 및 제거 비용 절감
 - 팀장으로서 프로젝트 기획 및 개발, 협업 진행
 
-[View Repository](https://github.com/gyunabry/GM7_TEAM01_WeaponMaster)
+[💻Repository](https://github.com/gyunabry/GM7_TEAM01_WeaponMaster) / [:page_facing_up:Technical Document](https://drive.google.com/file/d/1Lxom3Nz93ydhKARKxQoCf2dziuBWiyjR/view?usp=drive_link)
 
 ## 🤝🏻 Contact
 - Email: hanbin3471@gmail.com [![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:hanbin3471@gmail.com)
